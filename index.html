@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DCosmetics — Glycérine éclaircissante · Douala</title>
+<meta name="description" content="Glycérine éclaircissante DCosmetics : pure naturelle, jus de carotte, jus de citron, aloe vera. 250 ml et 500 ml. Fabriqué à Douala, livré dans la zone CEMAC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23241f19'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23f3eade' text-anchor='middle'%3EDC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Images plein écran, une par chapitre -->
+<div class="scenes is-hero" aria-hidden="true">
+  <figure class="scene is-active"><picture><source media="(min-width:900px)" srcset="assets/img/naturelle-wide.jpg"><img src="assets/img/naturelle.jpg" alt=""></picture></figure>
+  <figure class="scene"><picture><source media="(min-width:900px)" srcset="assets/img/duo-wide.jpg"><img src="assets/img/duo.jpg" alt=""></picture></figure>
+  <figure class="scene"><picture><source media="(min-width:900px)" srcset="assets/img/citron-wide.jpg"><img src="assets/img/citron.jpg" alt=""></picture></figure>
+  <figure class="scene"><picture><source media="(min-width:900px)" srcset="assets/img/aloe-wide.jpg"><img src="assets/img/aloe.jpg" alt=""></picture></figure>
+  <figure class="scene"><picture><source media="(min-width:900px)" srcset="assets/img/livraison-wide.jpg"><img src="assets/img/livraison.jpg" alt=""></picture></figure>
+  <div class="orb"></div>
+  <div class="veil"></div>
+</div>
+
+<header class="site-head">
+  <a class="brand" href="#top" aria-label="DCosmetics, retour en haut">DCosmetics</a>
+  <div class="head-side">
+    <p class="head-meta">Douala · Cameroun</p>
+    <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-hidden="true">
+  <div class="menu-top">
+    <p class="menu-brand">DCosmetics</p>
+    <button class="menu-close" id="menuClose" aria-label="Fermer le menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <ul class="menu-list">
+    <li><a href="#collection"><span>01</span>La collection</a></li>
+    <li><a href="#rituel"><span>02</span>Le rituel</a></li>
+    <li><a href="#formule"><span>03</span>La formule</a></li>
+    <li><a href="#livraison"><span>04</span>La livraison</a></li>
+  </ul>
+  <div class="menu-foot">
+    <p>Laboratoire DC — Douala, Cameroun</p>
+    <p>Vente en zone CEMAC · Fab. 2027 — Exp. 2035</p>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- Hero : image seule, comme dans la vidéo -->
+  <section class="panel panel--hero" data-scene="0">
+    <div class="hero-foot">
+      <p class="micro">Glycérine éclaircissante</p>
+      <p class="micro micro--right">Collection 2027</p>
+    </div>
+    <div class="scroll-cue" id="scrollCue">
+      <span class="scroll-line"></span>
+      <span class="micro">Défiler</span>
+    </div>
+  </section>
+
+  <section class="panel" id="collection" data-scene="1">
+    <div class="copy">
+      <p class="eyebrow"><span class="dot"></span>01 — La collection</p>
+      <h2>Quatre gestes,<br>une même clarté.</h2>
+      <p class="lead">Glycérine pure, carotte, citron, aloe vera. Quatre formules, deux formats, une même exigence : une peau nette, douce, lumineuse.</p>
+      <ul class="products">
+        <li>
+          <img src="assets/img/naturelle.jpg" alt="Flacon de glycérine pure naturelle" loading="lazy">
+          <span class="p-name">Glycérine pure naturelle</span>
+          <span class="p-size">250 · 500 ml</span>
+        </li>
+        <li>
+          <img src="assets/img/carotte.jpg" alt="Flacon de glycérine au jus de carotte" loading="lazy">
+          <span class="p-name">Jus de carotte</span>
+          <span class="p-size">250 · 500 ml</span>
+        </li>
+        <li>
+          <img src="assets/img/citron.jpg" alt="Flacon de glycérine au jus de citron" loading="lazy">
+          <span class="p-name">Jus de citron</span>
+          <span class="p-size">250 · 500 ml</span>
+        </li>
+        <li>
+          <img src="assets/img/aloe.jpg" alt="Flacon de glycérine traitante à l'aloe vera" loading="lazy">
+          <span class="p-name">Traitante aloe vera</span>
+          <span class="p-size">250 · 500 ml</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="panel" id="rituel" data-scene="2">
+    <div class="copy">
+      <p class="eyebrow"><span class="dot"></span>02 — Le rituel</p>
+      <h2>Le geste qui<br>change tout.</h2>
+      <p class="lead">Sur peau propre, matin et soir, sur le visage et le corps. Masser jusqu'à pénétration. La texture est fluide, jamais grasse.</p>
+      <a class="link-arrow" href="#formule">La formule <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="panel" id="formule" data-scene="3">
+    <div class="copy">
+      <p class="eyebrow"><span class="dot"></span>03 — La formule</p>
+      <h2>Pure,<br>et rien d'autre.</h2>
+      <p class="lead">Glycérine végétale, extraits de plantes, parfum. Formulée au laboratoire, à Douala, pour les peaux de la zone CEMAC.</p>
+      <ul class="chips">
+        <li>Fab. 2027</li>
+        <li>Exp. 2035</li>
+        <li>Vente en zone CEMAC</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="panel" id="livraison" data-scene="4">
+    <div class="copy">
+      <p class="eyebrow"><span class="dot"></span>04 — La livraison</p>
+      <h2>Livrée chez vous<br>en 48 heures.</h2>
+      <p class="lead">Douala, Yaoundé et toute la zone CEMAC. Flacon scellé, protégé, avec les dates de fabrication et de péremption sur l'étiquette.</p>
+      <a class="btn" href="#collection">Voir la collection <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <p class="foot-eyebrow">Laboratoire DC · Douala, Cameroun</p>
+  <p class="foot-mark">DCosmetics</p>
+  <div class="foot-row">
+    <p>Vente en zone CEMAC</p>
+    <p>Fab. 2027 — Exp. 2035</p>
+    <p>© 2026 DCosmetics</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
