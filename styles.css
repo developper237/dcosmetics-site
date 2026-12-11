@@ -503,6 +503,144 @@ main{ position:relative; z-index:2; }
   .p-size{ font-size:.55rem; letter-spacing:.06em; }
 }
 
+/* ---------- Bouton WhatsApp ---------- */
+.wa-float{
+  position:fixed; z-index:45;
+  right:clamp(16px,3vw,34px); bottom:clamp(16px,3vw,34px);
+  width:clamp(50px,4.4vw,58px); height:clamp(50px,4.4vw,58px);
+  display:grid; place-items:center;
+  border-radius:50%;
+  background:var(--ink); color:var(--cream);
+  box-shadow:0 14px 34px rgba(36,31,25,.24);
+  transition:background .35s ease, color .35s ease, transform .5s var(--ease);
+}
+
+.wa-float svg{ width:46%; height:46%; }
+
+.wa-float:hover{ background:#1faa55; color:#fff; transform:translateY(-3px); }
+
+/* ---------- Sections crème : témoignages, contact ---------- */
+.panel--flat{
+  background:var(--cream);
+  align-items:center;
+  padding-top:clamp(96px,15vh,160px);
+  padding-bottom:clamp(72px,12vh,130px);
+}
+
+.copy--wide{ width:min(100%,1060px); }
+
+.quotes{
+  display:grid; grid-template-columns:repeat(3,1fr);
+  gap:clamp(18px,2.6vw,38px);
+  margin-top:clamp(26px,4vh,44px);
+  border-top:1px solid var(--line);
+}
+
+.quotes li{ padding-top:clamp(18px,2.4vh,26px); }
+.quotes li + li{ border-left:1px solid var(--line); padding-left:clamp(18px,2.6vw,38px); }
+
+blockquote{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:300;
+  font-style:italic;
+  font-size:clamp(1.12rem,1.7vw,1.55rem);
+  line-height:1.32;
+  letter-spacing:-.005em;
+}
+
+.q-author{
+  margin-top:clamp(14px,2vh,20px);
+  font-size:.6rem; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--muted);
+}
+
+.q-author span{ margin-left:8px; color:var(--gold); }
+
+/* Contact */
+.contact-grid{
+  display:grid;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1fr);
+  gap:clamp(30px,5vw,76px);
+  align-items:start;
+}
+
+.contact-intro .lead{ max-width:34ch; }
+
+.contact-direct{
+  margin-top:clamp(20px,3vh,30px);
+  font-size:.62rem; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--muted);
+}
+
+.contact-direct a{ border-bottom:1px solid var(--line); transition:border-color .3s ease; }
+.contact-direct a:hover{ border-color:var(--ink); }
+
+/* Formulaire */
+.contact-form{
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:clamp(16px,2.4vw,26px) clamp(18px,2.4vw,30px);
+  margin-top:2px;
+}
+
+.field{ display:flex; flex-direction:column; gap:7px; }
+.field--full{ grid-column:1/-1; }
+
+.field label{
+  font-size:.58rem; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--muted);
+}
+
+.field input,
+.field select,
+.field textarea{
+  font-family:var(--sans); font-weight:300; font-size:.95rem;
+  color:var(--ink);
+  background:transparent;
+  border:0; border-bottom:1px solid var(--line); border-radius:0;
+  padding:9px 0;
+  transition:border-color .3s ease;
+}
+
+.field textarea{ resize:vertical; min-height:84px; }
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus{ outline:none; border-color:var(--ink); }
+
+.field input::placeholder,
+.field textarea::placeholder{ color:rgba(109,98,85,.55); }
+
+.form-note{
+  grid-column:1/-1; margin:0;
+  font-size:.72rem; letter-spacing:.03em; color:var(--muted);
+}
+
+.form-note.is-error{ color:#9c3b2a; }
+
+.form-actions{
+  grid-column:1/-1;
+  display:flex; align-items:center; flex-wrap:wrap;
+  gap:clamp(18px,3vw,32px);
+}
+
+.btn--form{ margin-top:0; cursor:pointer; font-family:var(--sans); font-size:.66rem; }
+
+.link-arrow--quiet{ border-bottom-color:var(--line); font-size:.62rem; }
+
+.foot-wa{ border-bottom:1px solid var(--line); transition:color .3s ease, border-color .3s ease; }
+.foot-wa:hover{ color:var(--ink); border-color:var(--ink); }
+
+@media (max-width:899px){
+  .panel--flat{ padding-top:clamp(56px,9vh,80px); padding-bottom:clamp(48px,8vh,72px); }
+  .quotes{ grid-template-columns:1fr; gap:0; margin-top:22px; }
+  .quotes li + li{ border-left:0; border-top:1px solid var(--line); margin-top:16px; padding-left:0; }
+  blockquote{ font-size:1.15rem; }
+  .contact-grid{ grid-template-columns:1fr; gap:26px; }
+  .contact-form{ grid-template-columns:1fr; gap:16px; }
+  .contact-direct{ margin-top:16px; }
+}
+
 /* Mouvement réduit */
 @media (prefers-reduced-motion:reduce){
   html{ scroll-behavior:auto; }

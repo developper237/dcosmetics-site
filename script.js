@@ -82,4 +82,45 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
   update();
+
+  /* ---------- Formulaire : envoi vers WhatsApp ---------- */
+  const form = document.getElementById('contactForm');
+  const note = document.getElementById('formNote');
+  const WHATSAPP = '237640592830';
+
+  if (form && note) {
+    const fields = {
+      name: document.getElementById('cf-name'),
+      phone: document.getElementById('cf-phone'),
+      product: document.getElementById('cf-product'),
+      message: document.getElementById('cf-message'),
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = fields.name.value.trim();
+      const phone = fields.phone.value.trim();
+      const message = fields.message.value.trim();
+
+      if (!name || !phone || !message) {
+        note.textContent = 'Renseignez votre nom, votre téléphone et votre message.';
+        note.classList.add('is-error');
+        (!name ? fields.name : !phone ? fields.phone : fields.message).focus();
+        return;
+      }
+
+      const text = `Bonjour DCosmetics, je suis ${name} (${phone}). Produit : ${fields.product.value}. ${message}`;
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      note.classList.remove('is-error');
+      note.textContent = 'WhatsApp s’ouvre avec votre message. Il ne reste qu’à l’envoyer.';
+      form.reset();
+    });
+
+    form.addEventListener('input', () => {
+      if (note.classList.contains('is-error')) {
+        note.textContent = '';
+        note.classList.remove('is-error');
+      }
+    });
+  }
 })();
